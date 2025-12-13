@@ -1,0 +1,138 @@
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    font-family: Roboto;
+    margin: 0;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px;
+    background-color: #1F2937;
+    color: white;
+    align-items: center;
+}
+
+.header ul{
+    display: flex;
+    list-style-type: none;
+    gap: 25px;
+    color: white;
+    margin-right: 250px;
+}
+
+.header img{
+    margin-left: 250px;
+    width: 80px;
+}
+
+.sub-header {
+    display: flex;
+    justify-content: space-between;
+    background-color: #1F2937;
+    color: white;
+    margin: 0;
+    padding: 15px;
+}
+
+.sub-h-banner {
+    margin-left: 250px;
+    width: 350px;
+}
+
+.sub-h-banner button{
+    color: white;
+    background-color: #3882F6;
+    border-radius: 12px;
+    padding: 5px 18px;
+    border: none;
+}
+
+.sub-h-banner h1{
+    color: #F9FAF8;
+    font-size: 48px;
+    font-weight: 900;
+    margin-bottom: 0;
+}
+
+.sub-h-banner p{
+    color: #E5E7EB;
+    font-size: 18px;
+    margin-top: 0;
+    margin-bottom: 4px;
+}
+
+.sub-header img {
+    margin-right: 250px;
+    width: 300px;
+}
+
+.content {
+    display: flex;
+    justify-content: center;
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 900;
+    background-color: white;
+}
+
+.image-grp {
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+    text-align: center;
+    color: rgb(49, 44, 44);
+}
+
+.image img {
+    width: 200px;
+    height: 200px;
+}
+
+.quote {
+    background-color: #E5E7EB;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 50px;
+}
+
+.sign-up-banner {
+    display: flex;
+    justify-content: space-around;
+    background-color: #3882F6;
+    margin: 80px 350px;
+    padding: 30px;
+    border-radius: 12px;
+    border: none;
+    color: white;
+}
+
+.sub-sub {
+    display: flex;
+    flex-direction: column;
+}
+
+.sign-up-banner button {
+    margin: auto 10px;
+    background-color: #3882F6;
+    color: white;
+    border-radius: 12px;
+    padding: 0px 22px;
+    height: 40px;
+    border-color: white;
+    box-shadow: none;
+    outline: none;
+    background: none;
+}
+
+.footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #1F2937;
+    color: white;
+    padding: 40px;
+}
